@@ -43,7 +43,7 @@ The docs are split by audience, so a change usually touches more than one:
 | `docs/reference.md` | Someone configuring or integrating — the full HTTP, CLI, and config-key reference. |
 | `packaging/config.example.toml` | Operator editing a live config. The authoritative annotated key reference. |
 | `man/gpu-arbiter.8`, `man/gpu-arbiter-config.5` | Same material as the two above, offline. Verify with `groff -man -ww -z man/<page>`. |
-| `CLAUDE.md` | Coding agents working in this repo. |
+| `AGENTS.md` | Coding agents working in this repo. |
 
 A new config key needs an entry in `config.example.toml`, `docs/reference.md`, and `man/gpu-arbiter-config.5` at minimum. A new metric or endpoint needs `docs/reference.md` and `man/gpu-arbiter.8`. Confirm any config you document actually parses: `gpu-arbiter --check-config --config <file>`.
 
