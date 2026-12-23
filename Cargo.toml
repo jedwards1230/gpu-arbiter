@@ -13,7 +13,7 @@ readme = "README.md"
 keywords = ["gpu", "gaming", "systemd", "ollama", "daemon"]
 categories = ["command-line-utilities", "os::linux-apis", "os::windows-apis", "hardware-support"]
 # Repo-internal tooling with no bearing on building or using the crate.
-exclude = [".github/", ".claude/", ".gitignore", "CLAUDE.md"]
+exclude = [".github/", ".claude/", ".gitignore", "AGENTS.md"]
 
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
