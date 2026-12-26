@@ -20,7 +20,7 @@ Pinned via `rust-toolchain.toml` to an exact version, Rust ≥ 1.88 (edition 202
 
 | Workflow | Triggers | What it does |
 |----------|----------|-------------|
-| `rust.yml` | Push/PR touching `src/**`, `Cargo.*`, `rust-toolchain.toml` | fmt → clippy → build (release) → test → build (musl static), plus a Windows job that builds and smoke-tests the client's unreachable-daemon exit code |
+| `rust.yml` | Push/PR touching `src/**`, `Cargo.toml`, `Cargo.lock`, `rust-toolchain.toml`, `.github/workflows/rust.yml` | fmt → clippy → build (release) → test → build (musl static), plus a Windows job that builds and smoke-tests the client's unreachable-daemon exit code |
 | `lint.yml` | Push/PR touching `.github/workflows/**` | actionlint on workflow files |
 | `release.yml` | Push to `main` (opt-in via `semver:*` PR label) | AI-generated release notes; publishes the musl daemon + tray binaries and the Windows `.exe` (the full daemon, not just the client) as Release artifacts |
 | `claude-pr-review.yml` | Pull requests | Automated Claude Code PR review |
