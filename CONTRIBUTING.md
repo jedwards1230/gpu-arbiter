@@ -29,7 +29,7 @@ cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 ```
 
-CI runs format check → clippy → build → test on every PR; all must pass.
+CI runs format check → clippy → build → test on PRs that touch `src/**`, `Cargo.toml`, `Cargo.lock`, `rust-toolchain.toml`, or `.github/workflows/rust.yml`; all must pass. Other PRs, such as docs-only ones, skip it.
 
 ## Documentation
 
@@ -61,8 +61,8 @@ Make sure all CI checks pass locally first — run the formatter, linter, and te
 ## Pull requests
 
 - Open the PR against `main`.
-- Every PR runs CI and an automated code review. Resolve **all** review threads before the PR is merged.
-- A PR can be merged once CI is green and all review threads are resolved.
+- Every PR runs an automated code review; the Rust and workflow-lint CI run when their paths change. Resolve **all** review threads before the PR is merged.
+- A PR can be merged once its checks are green and all review threads are resolved.
 
 ## Releases
 
